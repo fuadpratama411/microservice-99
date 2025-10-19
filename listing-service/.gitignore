@@ -1,0 +1,12 @@
+# Ignore virtualenv dir
+env/
+
+# Ignore SQLite db files
+*.db
+/.idea/
+
+# modifyd files
+pyproject.toml
+uv.lock
+.python-version
+.venv/
